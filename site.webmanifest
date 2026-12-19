@@ -1,0 +1,17 @@
+{
+  "name": "Daily Word 365",
+  "short_name": "Daily Word",
+  "description": "Read, study and remember God's Word every day.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101b2a",
+  "theme_color": "#101b2a",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
